@@ -3,8 +3,25 @@
   "name": "co.sponsorjobs/jobs",
   "title": "SponsorJobs",
   "description": "UK jobs at licensed visa sponsors, sponsor licence checks and Skilled Worker salary rules.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://sponsorjobs.co/apps",
-  "icons": [{ "src": "https://sponsorjobs.co/logo.png", "mimeType": "image/png", "sizes": ["400x400"] }],
-  "remotes": [{ "type": "streamable-http", "url": "https://sponsorjobs.co/mcp" }]
+  "icons": [
+    {
+      "src": "https://sponsorjobs.co/logo.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "400x400"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://sponsorjobs.co/mcp"
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/barisasaa/sponsorjobs-mcp",
+    "source": "github"
+  }
 }
