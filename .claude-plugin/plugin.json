@@ -20,5 +20,8 @@
     "careers"
   ],
   "privacyPolicyUrl": "https://sponsorjobs.co/privacy",
-  "icon": ".claude-plugin/icon.png"
+  "icon": ".claude-plugin/icon.png",
+  "supportUrl": "mailto:hello@sponsorjobs.co",
+  "documentationUrl": "https://sponsorjobs.co/apps",
+  "termsOfServiceUrl": "https://sponsorjobs.co/terms"
 }
