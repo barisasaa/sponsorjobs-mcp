@@ -1,0 +1,24 @@
+{
+  "name": "sponsorjobs",
+  "displayName": "SponsorJobs",
+  "version": "1.0.0",
+  "description": "UK jobs at licensed visa sponsors, sponsor licence checks and Skilled Worker visa salary rules, from SponsorJobs.",
+  "author": {
+    "name": "SponsorJobs",
+    "email": "hello@sponsorjobs.co",
+    "url": "https://sponsorjobs.co"
+  },
+  "homepage": "https://sponsorjobs.co/apps",
+  "repository": "https://github.com/barisasaa/sponsorjobs-mcp",
+  "license": "MIT",
+  "keywords": [
+    "jobs",
+    "uk",
+    "visa",
+    "skilled-worker",
+    "sponsorship",
+    "careers"
+  ],
+  "privacyPolicyUrl": "https://sponsorjobs.co/privacy",
+  "icon": ".claude-plugin/icon.png"
+}

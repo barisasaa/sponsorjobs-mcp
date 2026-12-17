@@ -1,0 +1,8 @@
+{
+  "name": "sponsorjobs",
+  "version": "1.0.0",
+  "description": "UK jobs at licensed visa sponsors, sponsor licence checks and Skilled Worker visa salary rules.",
+  "mcpServers": {
+    "sponsorjobs": { "httpUrl": "https://sponsorjobs.co/mcp" }
+  }
+}

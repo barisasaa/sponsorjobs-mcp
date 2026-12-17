@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "sponsorjobs": { "type": "http", "url": "https://sponsorjobs.co/mcp" }
+  }
+}

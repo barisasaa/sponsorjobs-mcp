@@ -1,0 +1,15 @@
+{
+  "name": "sponsorjobs",
+  "owner": {
+    "name": "SponsorJobs",
+    "email": "hello@sponsorjobs.co"
+  },
+  "plugins": [
+    {
+      "name": "sponsorjobs",
+      "source": "./",
+      "description": "UK jobs at licensed visa sponsors, sponsor licence checks and Skilled Worker visa salary rules."
+    }
+  ],
+  "description": "SponsorJobs: UK visa-sponsor jobs for Claude."
+}
